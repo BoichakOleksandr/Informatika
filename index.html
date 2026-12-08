@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Олександр Бойчак — front-end розробник</title>
+  <meta name="description" content="Сайт-резюме Олександра Бойчака: front-end розробник-початківець з Луцька. Проєкти, навички і контакти.">
+  <meta name="theme-color" content="#F4F1EA">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Олександр Бойчак — front-end розробник">
+  <meta property="og:description" content="Сайт-резюме Олександра Бойчака: front-end розробник-початківець з Луцька. Проєкти, навички і контакти.">
+  <meta property="og:locale" content="uk_UA">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <script>
+    /* Runs before the first paint, so a dark theme never flashes light. */
+    (function () {
+      var root = document.documentElement;
+      var theme = null;
+      root.classList.add('js');
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      root.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Unbounded:wght@500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="page page--home" id="top">
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <div class="scroll-sentinel" data-scroll-sentinel aria-hidden="true"></div>
+  <header class="header" data-header>
+    <div class="header__bar">
+      <div class="container header__inner">
+        <a class="logo" href="index.html" aria-label="Олександр Бойчак — на головну">
+          <span class="logo__mark" aria-hidden="true">ОБ</span>
+          <span class="logo__text" aria-hidden="true">
+            <span class="logo__name">Олександр Бойчак</span>
+            <span class="logo__role">front-end · junior</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Головна навігація">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="index.html" aria-current="page">Головна</a></li>
+            <li><a class="nav__link" href="about.html">Про мене</a></li>
+            <li><a class="nav__link" href="skills.html">Навички</a></li>
+            <li><a class="nav__link" href="projects.html">Проєкти</a></li>
+            <li><a class="nav__link" href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Увімкнути темну тему"><svg class="icon theme-toggle__moon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#moon"></use></svg><svg class="icon theme-toggle__sun" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#sun"></use></svg></button>
+          <a class="btn btn--secondary btn--sm header__cv" href="assets/docs/oleksandr-boichak-cv.pdf" download>
+            <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#download"></use></svg>
+            Резюме<span class="sr-only"> (PDF)</span>
+          </a>
+          <button class="icon-btn icon-btn--ink header__burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="menu" data-menu-open>
+            <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#menu"></use></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="menu dotgrid" id="menu" aria-label="Меню сайту" data-menu>
+    <div class="menu__inner">
+      <div class="menu__top">
+        <a class="logo" href="index.html" aria-label="Олександр Бойчак — на головну"><span class="logo__mark" aria-hidden="true">ОБ</span></a>
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Увімкнути темну тему"><svg class="icon theme-toggle__moon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#moon"></use></svg><svg class="icon theme-toggle__sun" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#sun"></use></svg></button>
+        <button class="icon-btn icon-btn--sun" type="button" aria-label="Закрити меню" data-menu-close>
+          <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#close"></use></svg>
+        </button>
+      </div>
+      <nav class="menu__nav" aria-label="Мобільна навігація">
+        <ul class="menu__list">
+          <li><a class="menu__link" href="index.html" aria-current="page"><span class="menu__num" aria-hidden="true">01</span><span class="menu__text">Головна</span></a></li>
+          <li><a class="menu__link" href="about.html"><span class="menu__num" aria-hidden="true">02</span><span class="menu__text">Про мене</span></a></li>
+          <li><a class="menu__link" href="skills.html"><span class="menu__num" aria-hidden="true">03</span><span class="menu__text">Навички</span></a></li>
+          <li><a class="menu__link" href="projects.html"><span class="menu__num" aria-hidden="true">04</span><span class="menu__text">Проєкти</span></a></li>
+          <li><a class="menu__link" href="contact.html"><span class="menu__num" aria-hidden="true">05</span><span class="menu__text">Контакти</span></a></li>
+        </ul>
+      </nav>
+      <div class="menu__bottom">
+        <a class="btn btn--primary btn--block" href="assets/docs/oleksandr-boichak-cv.pdf" download>
+          <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#download"></use></svg>
+          Резюме PDF
+        </a>
+        <div class="menu__row">
+          <p class="menu__status"><span class="status-dot" aria-hidden="true"></span>Відкритий до стажування</p>
+          <ul class="social menu__social" aria-label="Я в мережі">
+            <li><a class="icon-btn" href="https://github.com/BoichakOleksandr" aria-label="GitHub"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#code"></use></svg></a></li>
+            <li><a class="icon-btn" href="https://t.me/username" aria-label="Telegram"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#send"></use></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <main id="main">
+    <section class="hero dotgrid" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="pill"><span class="status-dot" aria-hidden="true"></span>Відкритий до стажування</p>
+          <div class="hero__intro">
+            <p class="hero__hello">// привіт, мене звати</p>
+            <h1 class="hero__title" id="hero-title">
+              <span>Олександр</span>
+              <span class="hero__title-outline">Бойчак</span>
+            </h1>
+          </div>
+          <p class="lead hero__lead">Front-end розробник-початківець. Перетворюю макети на <span class="marker">швидкі й охайні сторінки</span>, які зручно гортати і мишкою, і з клавіатури.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="projects.html">
+              Подивитись проєкти
+              <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-right"></use></svg>
+            </a>
+            <a class="btn btn--secondary" href="contact.html">Написати мені</a>
+          </div>
+          <ul class="social" aria-label="Я в мережі">
+            <li><a class="icon-btn" href="https://github.com/BoichakOleksandr" aria-label="GitHub"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#code"></use></svg></a></li>
+            <li><a class="icon-btn" href="https://t.me/username" aria-label="Telegram"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#send"></use></svg></a></li>
+            <li><a class="icon-btn" href="https://www.linkedin.com/in/username" aria-label="LinkedIn"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#work"></use></svg></a></li>
+            <li><a class="icon-btn" href="mailto:oleksandr.boichak@example.com" aria-label="Email"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#mail"></use></svg></a></li>
+          </ul>
+        </div>
+
+        <figure class="hero__figure">
+          <div class="photo">
+            <div class="photo__frame" aria-hidden="true"></div>
+            <!-- Replace with <img src="assets/img/photo.jpg" alt="Олександр Бойчак" width="420" height="525"> -->
+            <div class="photo__img" role="img" aria-label="Місце для фото Олександра">
+              <svg viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="78" r="40"></circle><path d="M24 200c6-52 38-80 76-80s70 28 76 80z"></path></svg>
+              <span class="label photo__caption" aria-hidden="true">Фото 4:5</span>
+            </div>
+            <p class="sticker sticker--years">
+              <span class="sticker__big">3+</span>
+              <span class="sticker__small">роки пишу код</span>
+            </p>
+            <p class="sticker sticker--place">
+              <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#pin"></use></svg>
+              <span>Луцьк<span class="sticker__country">, Україна</span></span>
+            </p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Технології, з якими я працюю">
+      <div class="ticker__band">
+        <div class="ticker__track">
+          <ul class="ticker__list">
+            <li>HTML</li>
+            <li aria-hidden="true">✦</li>
+            <li>CSS</li>
+            <li aria-hidden="true">✦</li>
+            <li>JavaScript</li>
+            <li aria-hidden="true">✦</li>
+            <li>Git</li>
+            <li aria-hidden="true">✦</li>
+            <li>Figma</li>
+            <li aria-hidden="true">✦</li>
+            <li>Адаптивна верстка</li>
+            <li aria-hidden="true">✦</li>
+            <li>Доступність</li>
+            <li aria-hidden="true">✦</li>
+            <li>BEM</li>
+            <li aria-hidden="true">✦</li>
+            <li>DevTools</li>
+            <li aria-hidden="true">✦</li>
+          </ul>
+          <ul class="ticker__list" aria-hidden="true">
+            <li>HTML</li>
+            <li aria-hidden="true">✦</li>
+            <li>CSS</li>
+            <li aria-hidden="true">✦</li>
+            <li>JavaScript</li>
+            <li aria-hidden="true">✦</li>
+            <li>Git</li>
+            <li aria-hidden="true">✦</li>
+            <li>Figma</li>
+            <li aria-hidden="true">✦</li>
+            <li>Адаптивна верстка</li>
+            <li aria-hidden="true">✦</li>
+            <li>Доступність</li>
+            <li aria-hidden="true">✦</li>
+            <li>BEM</li>
+            <li aria-hidden="true">✦</li>
+            <li>DevTools</li>
+            <li aria-hidden="true">✦</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Коротко в цифрах" data-counters>
+      <ul class="container stats__list">
+        <li class="stat">
+          <p class="stat__value" aria-hidden="true"><span class="stat__num" data-count="12">12</span></p>
+          <p class="stat__label"><span class="sr-only">12 </span>проєктів у портфоліо</p>
+        </li>
+        <li class="stat">
+          <p class="stat__value" aria-hidden="true"><span class="stat__num" data-count="3">3</span></p>
+          <p class="stat__label"><span class="sr-only">3 </span>роки з кодом</p>
+        </li>
+        <li class="stat">
+          <p class="stat__value" aria-hidden="true"><span class="stat__num" data-count="480">480</span><span class="stat__plus">+</span></p>
+          <p class="stat__label"><span class="sr-only">480+ </span>комітів на GitHub</p>
+        </li>
+        <li class="stat">
+          <p class="stat__value" aria-hidden="true"><span class="stat__num" data-count="2">2</span></p>
+          <p class="stat__label"><span class="sr-only">2 </span>хакатони</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="featured" aria-labelledby="featured-title">
+      <div class="container featured__inner">
+        <div class="section-head">
+          <p class="eyebrow">01 — Вибране</p>
+          <h2 class="h2" id="featured-title">Проєкти, якими пишаюсь</h2>
+        </div>
+        <a class="link-more featured__all" href="projects.html">
+          Усі проєкти
+          <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-right"></use></svg>
+        </a>
+        <div class="featured__grid">
+          <article class="card card--raised project project--wide">
+            <div class="project__media media--accent">
+              <svg viewBox="0 0 320 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ілюстрація проєкту Weatherly">
+                <circle cx="232" cy="76" r="40" style="fill: var(--sun)"></circle>
+                <rect x="48" y="58" width="150" height="124" rx="18" style="fill: var(--surface)"></rect>
+                <text x="66" y="118" style="fill: var(--accent); font-family: Unbounded, sans-serif; font-weight: 700; font-size: 40px">18°</text>
+                <text x="68" y="144" style="fill: var(--ink-3); font-family: 'JetBrains Mono', monospace; font-size: 11px">ЛУЦЬК · ХМАРНО</text>
+                <rect x="66" y="158" width="16" height="12" rx="3" style="fill: var(--accent)"></rect>
+                <rect x="90" y="152" width="16" height="18" rx="3" style="fill: var(--accent)"></rect>
+                <rect x="114" y="162" width="16" height="8" rx="3" style="fill: var(--accent)"></rect>
+                <rect x="138" y="148" width="16" height="22" rx="3" style="fill: var(--accent)"></rect>
+                <rect x="162" y="156" width="16" height="14" rx="3" style="fill: var(--accent)"></rect>
+                <path d="M214 140c0-14 11-24 25-24 11 0 20 6 23 16 11 1 19 9 19 20 0 11-9 20-21 20h-42c-11 0-20-9-20-19 0-8 6-13 16-13z" style="fill: var(--surface)"></path>
+              </svg>
+            </div>
+            <div class="project__body">
+              <ul class="tags" aria-label="Технології">
+                <li class="tag">JavaScript</li><li class="tag">Fetch API</li>
+              </ul>
+              <div class="project__head">
+                <h3 class="project__title--display">Weatherly</h3>
+                <span class="project__year">2026</span>
+              </div>
+              <p class="muted">Погодний віджет: прогноз на 5 днів, пошук міста з підказками, улюблені міста зберігаються між сесіями.</p>
+              <div class="project__actions">
+                <a class="btn btn--primary btn--sm" href="projects.html#weatherly">Детальніше<span class="sr-only"> про Weatherly</span></a>
+                <a class="btn btn--ghost btn--sm project__code" href="https://github.com/BoichakOleksandr">
+                  <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#code"></use></svg>
+                  Код<span class="sr-only"> Weatherly на GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project">
+            <div class="project__media media--sun">
+              <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ілюстрація проєкту Кав'ярня «Зерно»">
+                <circle cx="160" cy="104" r="64" style="fill: var(--surface)"></circle>
+                <circle cx="160" cy="104" r="48" style="fill: #3B2A20"></circle>
+                <path d="M160 128c-14-10-24-18-24-28a10 10 0 0 1 24-4 10 10 0 0 1 24 4c0 10-10 18-24 28z" style="fill: #E9D5B8"></path>
+                <path d="M222 92h14a16 16 0 0 1 0 32h-14" style="fill: none; stroke: var(--surface); stroke-width: 10"></path>
+              </svg>
+            </div>
+            <div class="project__body">
+              <ul class="tags" aria-label="Технології">
+                <li class="tag">Верстка</li><li class="tag">Фриланс</li>
+              </ul>
+              <div class="project__head">
+                <h3 class="h3">Кав'ярня «Зерно»</h3>
+                <span class="project__year">2025</span>
+              </div>
+              <p class="muted clamp-3">Лендинг для локальної кав'ярні: меню з фільтром, мапа, форма бронювання столика. Перший проєкт для реального замовника — від макета до публікації.</p>
+              <div class="project__footer">
+                <a class="link-accent" href="projects.html#zerno">
+                  Детальніше<span class="sr-only"> про Кав'ярню «Зерно»</span>
+                  <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-right"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="cta__band">
+        <div class="container cta__inner">
+          <div class="cta__text-wrap">
+            <h2 class="cta__title" id="cta-title">Шукаєте стажера, який доводить справи до кінця?</h2>
+            <p class="cta__text">Відкритий до стажування і практики з жовтня 2026. Офіс у Луцьку або віддалено.</p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--sun" href="contact.html">
+              Написати мені
+              <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-right"></use></svg>
+            </a>
+            <a class="cta__link" href="assets/docs/oleksandr-boichak-cv.pdf" download>Завантажити резюме<span class="sr-only"> (PDF)</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__cta">
+        <p class="label footer__kicker">Є ідея чи вакансія?</p>
+        <a class="footer__big" href="contact.html">
+          Давайте поговоримо
+          <svg class="icon" width="44" height="44" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#external"></use></svg>
+        </a>
+      </div>
+      <div class="footer__cols">
+        <nav class="footer__col" aria-label="Навігація у футері">
+          <p class="label footer__title">Сторінки</p>
+          <ul class="footer__list">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про мене</a></li>
+            <li><a href="skills.html">Навички</a></li>
+            <li><a href="projects.html">Проєкти</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <p class="label footer__title">Я в мережі</p>
+          <ul class="footer__list">
+            <li><a href="https://github.com/BoichakOleksandr">GitHub <span class="footer__ext" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://t.me/username">Telegram <span class="footer__ext" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/username">LinkedIn <span class="footer__ext" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-current-year>2026</span> Олександр Бойчак<span class="footer__made"> · Зроблено вручну: HTML, CSS, JS</span></p>
+        <a class="footer__top" href="#top">
+          <span class="footer__top-text">Вгору</span>
+          <span class="footer__top-circle"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-up"></use></svg></span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Вгору" data-to-top>
+    <svg class="icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-up"></use></svg>
+  </button>
+
+</body>
+</html>

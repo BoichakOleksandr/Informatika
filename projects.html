@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проєкти — Олександр Бойчак</title>
+  <meta name="description" content="Портфоліо: навчальні проєкти, фриланс і проєкти для себе — з демо й відкритим кодом.">
+  <meta name="theme-color" content="#F4F1EA">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Проєкти — Олександр Бойчак">
+  <meta property="og:description" content="Портфоліо: навчальні проєкти, фриланс і проєкти для себе — з демо й відкритим кодом.">
+  <meta property="og:locale" content="uk_UA">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <script>
+    /* Runs before the first paint, so a dark theme never flashes light. */
+    (function () {
+      var root = document.documentElement;
+      var theme = null;
+      root.classList.add('js');
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      root.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Unbounded:wght@500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="page page--projects" id="top">
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <div class="scroll-sentinel" data-scroll-sentinel aria-hidden="true"></div>
+  <header class="header" data-header>
+    <div class="header__bar">
+      <div class="container header__inner">
+        <a class="logo" href="index.html" aria-label="Олександр Бойчак — на головну">
+          <span class="logo__mark" aria-hidden="true">ОБ</span>
+          <span class="logo__text" aria-hidden="true">
+            <span class="logo__name">Олександр Бойчак</span>
+            <span class="logo__role">front-end · junior</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Головна навігація">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="index.html">Головна</a></li>
+            <li><a class="nav__link" href="about.html">Про мене</a></li>
+            <li><a class="nav__link" href="skills.html">Навички</a></li>
+            <li><a class="nav__link" href="projects.html" aria-current="page">Проєкти</a></li>
+            <li><a class="nav__link" href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Увімкнути темну тему"><svg class="icon theme-toggle__moon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#moon"></use></svg><svg class="icon theme-toggle__sun" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#sun"></use></svg></button>
+          <a class="btn btn--secondary btn--sm header__cv" href="assets/docs/oleksandr-boichak-cv.pdf" download>
+            <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#download"></use></svg>
+            Резюме<span class="sr-only"> (PDF)</span>
+          </a>
+          <button class="icon-btn icon-btn--ink header__burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="menu" data-menu-open>
+            <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#menu"></use></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="menu dotgrid" id="menu" aria-label="Меню сайту" data-menu>
+    <div class="menu__inner">
+      <div class="menu__top">
+        <a class="logo" href="index.html" aria-label="Олександр Бойчак — на головну"><span class="logo__mark" aria-hidden="true">ОБ</span></a>
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Увімкнути темну тему"><svg class="icon theme-toggle__moon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#moon"></use></svg><svg class="icon theme-toggle__sun" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#sun"></use></svg></button>
+        <button class="icon-btn icon-btn--sun" type="button" aria-label="Закрити меню" data-menu-close>
+          <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#close"></use></svg>
+        </button>
+      </div>
+      <nav class="menu__nav" aria-label="Мобільна навігація">
+        <ul class="menu__list">
+          <li><a class="menu__link" href="index.html"><span class="menu__num" aria-hidden="true">01</span><span class="menu__text">Головна</span></a></li>
+          <li><a class="menu__link" href="about.html"><span class="menu__num" aria-hidden="true">02</span><span class="menu__text">Про мене</span></a></li>
+          <li><a class="menu__link" href="skills.html"><span class="menu__num" aria-hidden="true">03</span><span class="menu__text">Навички</span></a></li>
+          <li><a class="menu__link" href="projects.html" aria-current="page"><span class="menu__num" aria-hidden="true">04</span><span class="menu__text">Проєкти</span></a></li>
+          <li><a class="menu__link" href="contact.html"><span class="menu__num" aria-hidden="true">05</span><span class="menu__text">Контакти</span></a></li>
+        </ul>
+      </nav>
+      <div class="menu__bottom">
+        <a class="btn btn--primary btn--block" href="assets/docs/oleksandr-boichak-cv.pdf" download>
+          <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#download"></use></svg>
+          Резюме PDF
+        </a>
+        <div class="menu__row">
+          <p class="menu__status"><span class="status-dot" aria-hidden="true"></span>Відкритий до стажування</p>
+          <ul class="social menu__social" aria-label="Я в мережі">
+            <li><a class="icon-btn" href="https://github.com/BoichakOleksandr" aria-label="GitHub"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#code"></use></svg></a></li>
+            <li><a class="icon-btn" href="https://t.me/username" aria-label="Telegram"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#send"></use></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <main id="main">
+    <section class="page-head dotgrid" aria-labelledby="page-title">
+      <div class="container page-head__inner">
+        <nav class="breadcrumbs" aria-label="Хлібні крихти">
+          <ol class="breadcrumbs__list">
+            <li><a href="index.html">Головна</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page">Проєкти</li>
+          </ol>
+        </nav>
+        <p class="eyebrow">04 — Портфоліо</p>
+        <h1 class="h1 page-head__title" id="page-title">Проєкти <span class="page-head__count" aria-hidden="true">(<span data-total>06</span>)</span></h1>
+        <p class="lead page-head__lead">Навчальні, фриланс і для себе. У кожного — живе демо й відкритий код.</p>
+      </div>
+    </section>
+
+    <div class="container page-body">
+      <section class="projects" aria-label="Список проєктів" data-projects>
+        <div class="toolbar">
+          <div class="filters" role="group" aria-label="Фільтр за категорією">
+            <button class="chip" type="button" aria-pressed="true" data-filter="all">Усі <span class="chip__count" data-count-for="all">–</span></button>
+            <button class="chip" type="button" aria-pressed="false" data-filter="layout">Верстка <span class="chip__count" data-count-for="layout">–</span></button>
+            <button class="chip" type="button" aria-pressed="false" data-filter="js">JavaScript <span class="chip__count" data-count-for="js">–</span></button>
+            <button class="chip" type="button" aria-pressed="false" data-filter="design">Дизайн <span class="chip__count" data-count-for="design">–</span></button>
+            <button class="chip" type="button" aria-pressed="false" data-filter="edu">Навчальні <span class="chip__count" data-count-for="edu">–</span></button>
+          </div>
+          <div class="sort">
+            <label class="label sort__label" for="sort">Сортувати</label>
+            <div class="sort__control">
+              <select class="sort__select" id="sort" data-sort>
+                <option value="new">Спочатку нові</option>
+                <option value="old">Спочатку старі</option>
+                <option value="name">За назвою</option>
+              </select>
+              <svg class="icon sort__chevron" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#chevron-down"></use></svg>
+            </div>
+          </div>
+        </div>
+
+        <p class="sr-only" aria-live="polite" data-results></p>
+
+        <ul class="projects__grid" data-grid>
+          <li class="card project project--featured" id="weatherly" data-project="weatherly" data-categories="js" data-year="2026" data-title="Weatherly">
+            <div class="project__media media--accent">
+              <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ілюстрація проєкту Weatherly">
+                <circle cx="300" cy="80" r="46" style="fill: var(--sun)"></circle>
+                <rect x="60" y="56" width="190" height="152" rx="22" style="fill: var(--surface)"></rect>
+                <text x="84" y="128" style="fill: var(--accent); font-family: Unbounded, sans-serif; font-weight: 700; font-size: 52px">18°</text>
+                <text x="86" y="156" style="fill: var(--ink-3); font-family: 'JetBrains Mono', monospace; font-size: 12px">ЛУЦЬК · ХМАРНО</text>
+                <rect x="86" y="176" width="20" height="14" rx="4" style="fill: var(--accent)"></rect>
+                <rect x="116" y="168" width="20" height="22" rx="4" style="fill: var(--accent)"></rect>
+                <rect x="146" y="180" width="20" height="10" rx="4" style="fill: var(--accent)"></rect>
+                <rect x="176" y="162" width="20" height="28" rx="4" style="fill: var(--accent)"></rect>
+                <rect x="206" y="172" width="20" height="18" rx="4" style="fill: var(--accent)"></rect>
+                <path d="M276 172c0-17 13-29 30-29 13 0 24 8 28 19 13 1 23 11 23 24 0 14-11 24-25 24h-51c-14 0-24-11-24-23 0-9 7-15 19-15z" style="fill: var(--surface)"></path>
+              </svg>
+            </div>
+            <div class="project__body">
+              <ul class="tags" aria-label="Теги"><li class="tag tag--sun">★ Обраний</li><li class="tag">JavaScript</li><li class="tag">Fetch API</li></ul>
+              <div class="project__head">
+                <h2 class="project__title--display">Weatherly</h2>
+                <span class="project__year">2026</span>
+              </div>
+              <p class="muted project__desc">Погодний віджет: прогноз на 5 днів, пошук міста з підказками, улюблені міста зберігаються між сесіями. Працює офлайн з останніми даними.</p>
+              <div class="project__actions">
+                <button class="btn btn--primary btn--sm" type="button" data-open-project="weatherly">Детальніше<span class="sr-only"> — Weatherly</span></button>
+                <a class="icon-btn" href="https://github.com/BoichakOleksandr" aria-label="Код Weatherly на GitHub"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#code"></use></svg></a>
+                <a class="icon-btn project__demo" href="https://github.com/BoichakOleksandr" aria-label="Демо Weatherly"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#external"></use></svg></a>
+              </div>
+            </div>
+          </li>
+          <li class="card project" id="zerno" data-project="zerno" data-categories="layout" data-year="2025" data-title="Кав&#x27;ярня «Зерно»">
+            <div class="project__media media--sun">
+              <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ілюстрація проєкту Кав'ярня «Зерно»">
+                <circle cx="160" cy="104" r="64" style="fill: var(--surface)"></circle>
+                <circle cx="160" cy="104" r="48" style="fill: #3B2A20"></circle>
+                <path d="M160 128c-14-10-24-18-24-28a10 10 0 0 1 24-4 10 10 0 0 1 24 4c0 10-10 18-24 28z" style="fill: #E9D5B8"></path>
+                <path d="M222 92h14a16 16 0 0 1 0 32h-14" style="fill: none; stroke: var(--surface); stroke-width: 10"></path>
+              </svg>
+            </div>
+            <div class="project__body">
+              <ul class="tags" aria-label="Теги"><li class="tag">Верстка</li><li class="tag">Фриланс</li></ul>
+              <div class="project__head">
+                <h2 class="h3">Кав'ярня «Зерно»</h2>
+                <span class="project__year">2025</span>
+              </div>
+              <p class="muted clamp-3 project__desc">Лендинг для локальної кав'ярні: меню з фільтром, мапа, форма бронювання столика. Перший проєкт для реального замовника — від макета до публікації.</p>
+              <div class="project__footer">
+                <button class="link-accent" type="button" data-open-project="zerno">
+                  Детальніше<span class="sr-only"> — Кав'ярня «Зерно»</span>
+                  <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-right"></use></svg>
+                </button>
+                <a class="icon-btn" href="https://github.com/BoichakOleksandr" aria-label="Код Кав'ярні Зерно на GitHub"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#code"></use></svg></a>
+              </div>
+            </div>
+          </li>
+          <li class="card project" id="pomodoro" data-project="pomodoro" data-categories="js" data-year="2025" data-title="Pomodoro Flow">
+            <div class="project__media media--paper">
+              <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ілюстрація проєкту Pomodoro Flow">
+                <circle cx="160" cy="100" r="58" style="fill: none; stroke: var(--line); stroke-width: 12"></circle>
+                <circle cx="160" cy="100" r="58" transform="rotate(-90 160 100)" style="fill: none; stroke: var(--accent); stroke-width: 12; stroke-linecap: round; stroke-dasharray: 255 365"></circle>
+                <text x="160" y="109" text-anchor="middle" style="fill: var(--ink); font-family: Unbounded, sans-serif; font-weight: 700; font-size: 24px">24:59</text>
+              </svg>
+            </div>
+            <div class="project__body">
+              <ul class="tags" aria-label="Теги"><li class="tag">JavaScript</li><li class="tag">LocalStorage</li></ul>
+              <div class="project__head">
+                <h2 class="h3">Pomodoro Flow</h2>
+                <span class="project__year">2025</span>
+              </div>
+              <p class="muted clamp-3 project__desc">Таймер концентрації: налаштування циклів, звукові сигнали, статистика за тиждень у вигляді графіка.</p>
+              <div class="project__footer">
+                <button class="link-accent" type="button" data-open-project="pomodoro">
+                  Детальніше<span class="sr-only"> — Pomodoro Flow</span>
+                  <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-right"></use></svg>
+                </button>
+                <a class="icon-btn" href="https://github.com/BoichakOleksandr" aria-label="Код Pomodoro Flow на GitHub"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#code"></use></svg></a>
+              </div>
+            </div>
+          </li>
+          <li class="card project" id="routes" data-project="routes" data-categories="js edu" data-year="2025" data-title="Міські маршрути">
+            <div class="project__media media--accent">
+              <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ілюстрація проєкту Міські маршрути">
+                <path d="M0 60h320M0 140h320M80 0v200M200 0v200M260 0v200" style="stroke: var(--surface); stroke-width: 10"></path>
+                <path d="M40 170L80 140L140 140L200 60L260 40" style="fill: none; stroke: var(--accent); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 2 12"></path>
+                <circle cx="40" cy="170" r="8" style="fill: var(--ink)"></circle>
+                <circle cx="140" cy="140" r="7" style="fill: var(--surface); stroke: var(--ink); stroke-width: 3"></circle>
+                <circle cx="260" cy="40" r="11" style="fill: var(--sun); stroke: var(--ink); stroke-width: 3"></circle>
+              </svg>
+            </div>
+            <div class="project__body">
+              <ul class="tags" aria-label="Теги"><li class="tag">JavaScript</li><li class="tag">Навчальний</li></ul>
+              <div class="project__head">
+                <h2 class="h3">Міські маршрути</h2>
+                <span class="project__year">2025</span>
+              </div>
+              <p class="muted clamp-3 project__desc">Інтерактивна мапа пішохідних маршрутів містом: точки інтересу, фото і час на кожен маршрут. Курсова робота з веб-програмування.</p>
+              <div class="project__footer">
+                <button class="link-accent" type="button" data-open-project="routes">
+                  Детальніше<span class="sr-only"> — Міські маршрути</span>
+                  <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-right"></use></svg>
+                </button>
+                <a class="icon-btn" href="https://github.com/BoichakOleksandr" aria-label="Код Міських маршрутів на GitHub"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#code"></use></svg></a>
+              </div>
+            </div>
+          </li>
+          <li class="card project" id="kulbaba" data-project="kulbaba" data-categories="design" data-year="2025" data-title="UI Kit «Кульбаба»">
+            <div class="project__media media--sun">
+              <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ілюстрація проєкту UI Kit «Кульбаба»">
+                <path d="M160 92v100" style="stroke: #16161B; stroke-width: 3"></path>
+                <g style="stroke: #16161B; stroke-width: 2">
+                  <path d="M160 92L160 40M160 92L196 56M160 92L212 92M160 92L196 128M160 92L124 128M160 92L108 92M160 92L124 56M160 92L180 44M160 92L208 72M160 92L140 44M160 92L112 72"></path>
+                </g>
+                <g style="fill: #FFFFFF; stroke: #16161B; stroke-width: 2">
+                  <circle cx="160" cy="40" r="5"></circle><circle cx="196" cy="56" r="5"></circle><circle cx="212" cy="92" r="5"></circle>
+                  <circle cx="196" cy="128" r="5"></circle><circle cx="124" cy="128" r="5"></circle><circle cx="108" cy="92" r="5"></circle>
+                  <circle cx="124" cy="56" r="5"></circle><circle cx="180" cy="44" r="4"></circle><circle cx="208" cy="72" r="4"></circle>
+                  <circle cx="140" cy="44" r="4"></circle><circle cx="112" cy="72" r="4"></circle>
+                </g>
+                <circle cx="160" cy="92" r="11" style="fill: #16161B"></circle>
+                <rect x="236" y="150" width="56" height="22" rx="11" style="fill: #16161B"></rect>
+                <rect x="28" y="30" width="44" height="44" rx="12" style="fill: #FFFFFF; stroke: #16161B; stroke-width: 2"></rect>
+              </svg>
+            </div>
+            <div class="project__body">
+              <ul class="tags" aria-label="Теги"><li class="tag">Дизайн</li><li class="tag">Figma</li></ul>
+              <div class="project__head">
+                <h2 class="h3">UI Kit «Кульбаба»</h2>
+                <span class="project__year">2025</span>
+              </div>
+              <p class="muted clamp-3 project__desc">Набір компонентів у Figma: кнопки, поля, картки, навігація — понад 40 елементів у світлій і темній темах, з токенами кольорів.</p>
+              <div class="project__footer">
+                <button class="link-accent" type="button" data-open-project="kulbaba">
+                  Детальніше<span class="sr-only"> — UI Kit «Кульбаба»</span>
+                  <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-right"></use></svg>
+                </button>
+                <a class="icon-btn" href="https://www.figma.com/" aria-label="Відкрити UI Kit Кульбаба у Figma"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#external"></use></svg></a>
+              </div>
+            </div>
+          </li>
+          <li class="card project" id="quiz" data-project="quiz" data-categories="layout edu" data-year="2024" data-title="Квіз «Хто ти в IT?»">
+            <div class="project__media media--paper">
+              <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ілюстрація проєкту Квіз «Хто ти в IT?»">
+                <rect x="96" y="34" width="140" height="136" rx="16" transform="rotate(-8 166 102)" style="fill: var(--accent-soft)"></rect>
+                <rect x="92" y="30" width="140" height="136" rx="16" style="fill: var(--surface); stroke: var(--line); stroke-width: 2"></rect>
+                <text x="162" y="94" text-anchor="middle" style="fill: var(--accent); font-family: Unbounded, sans-serif; font-weight: 700; font-size: 52px">?</text>
+                <rect x="112" y="112" width="100" height="14" rx="7" style="fill: var(--surface-2)"></rect>
+                <rect x="112" y="134" width="70" height="14" rx="7" style="fill: var(--sun)"></rect>
+              </svg>
+            </div>
+            <div class="project__body">
+              <ul class="tags" aria-label="Теги"><li class="tag">Верстка</li><li class="tag">Навчальний</li></ul>
+              <div class="project__head">
+                <h2 class="h3">Квіз «Хто ти в IT?»</h2>
+                <span class="project__year">2024</span>
+              </div>
+              <p class="muted clamp-3 project__desc">Тест з 10 питань з прогрес-баром, підсумковою карткою результату і кнопкою «поділитися». Мій перший проєкт з JavaScript.</p>
+              <div class="project__footer">
+                <button class="link-accent" type="button" data-open-project="quiz">
+                  Детальніше<span class="sr-only"> — Квіз «Хто ти в IT?»</span>
+                  <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-right"></use></svg>
+                </button>
+                <a class="icon-btn" href="https://github.com/BoichakOleksandr" aria-label="Код Квізу на GitHub"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#code"></use></svg></a>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <div class="empty dotgrid" data-empty hidden>
+          <span class="empty__icon"><svg class="icon" width="28" height="28" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#search"></use></svg></span>
+          <p class="empty__title">Тут поки порожньо</p>
+          <p class="small muted">У цій категорії ще немає проєктів.</p>
+          <button class="btn btn--secondary btn--sm" type="button" data-reset>Показати всі</button>
+        </div>
+
+        <div class="projects__footer">
+          <button class="btn btn--secondary btn--block" type="button" data-more hidden>
+            Показати ще <span data-more-count>3</span>
+            <span class="btn__meta" data-more-meta>3 / 6</span>
+          </button>
+          <a class="link-more" href="https://github.com/BoichakOleksandr">
+            Більше коду — на GitHub
+            <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#external"></use></svg>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__cta">
+        <p class="label footer__kicker">Є ідея чи вакансія?</p>
+        <a class="footer__big" href="contact.html">
+          Давайте поговоримо
+          <svg class="icon" width="44" height="44" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#external"></use></svg>
+        </a>
+      </div>
+      <div class="footer__cols">
+        <nav class="footer__col" aria-label="Навігація у футері">
+          <p class="label footer__title">Сторінки</p>
+          <ul class="footer__list">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про мене</a></li>
+            <li><a href="skills.html">Навички</a></li>
+            <li><a href="projects.html">Проєкти</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <p class="label footer__title">Я в мережі</p>
+          <ul class="footer__list">
+            <li><a href="https://github.com/BoichakOleksandr">GitHub <span class="footer__ext" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://t.me/username">Telegram <span class="footer__ext" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/username">LinkedIn <span class="footer__ext" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-current-year>2026</span> Олександр Бойчак<span class="footer__made"> · Зроблено вручну: HTML, CSS, JS</span></p>
+        <a class="footer__top" href="#top">
+          <span class="footer__top-text">Вгору</span>
+          <span class="footer__top-circle"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-up"></use></svg></span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Вгору" data-to-top>
+    <svg class="icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-up"></use></svg>
+  </button>
+  <dialog class="modal" id="project-modal" aria-label="Деталі проєкту" data-modal>
+    <div class="modal__hero" data-modal-hero>
+      <div class="modal__media" data-modal-media></div>
+      <button class="icon-btn modal__close" type="button" aria-label="Закрити" data-modal-close><svg class="icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#close"></use></svg></button>
+      <span class="modal__counter" data-modal-counter></span>
+    </div>
+    <div class="modal__body" data-modal-body></div>
+  </dialog>
+
+  <!-- One template for all six projects; JS fills it with textContent. -->
+  <template id="project-template">
+    <div class="modal__intro">
+      <ul class="tags" data-slot="tags"></ul>
+      <h2 class="modal__title" id="modal-title" tabindex="-1" data-slot="title"></h2>
+    </div>
+    <div class="modal__cols">
+      <div class="modal__col">
+        <p class="modal__desc" data-slot="description"></p>
+        <div class="modal__block">
+          <h3 class="label modal__label">Що я зробив</h3>
+          <ul class="modal__done" data-slot="done">
+            <li data-slot-item><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#check"></use></svg><span></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal__col">
+        <dl class="modal__meta">
+          <div class="modal__meta-row"><dt class="label">Рік</dt><dd data-slot="year"></dd></div>
+          <div class="modal__meta-row"><dt class="label">Роль</dt><dd data-slot="role"></dd></div>
+          <div class="modal__meta-row"><dt class="label">Тривалість</dt><dd data-slot="duration"></dd></div>
+        </dl>
+        <div class="modal__block">
+          <h3 class="label modal__label">Стек</h3>
+          <ul class="modal__stack" data-slot="stack"></ul>
+        </div>
+      </div>
+    </div>
+    <div class="modal__footer">
+      <a class="btn btn--primary" href="https://github.com/BoichakOleksandr" data-slot="demo"><span data-slot="demoLabel"></span><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#external"></use></svg></a>
+      <a class="btn btn--secondary" href="https://github.com/BoichakOleksandr" data-slot="code">Код на GitHub</a>
+      <div class="modal__nav">
+        <button class="icon-btn" type="button" aria-label="Попередній проєкт" data-modal-prev><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-left"></use></svg></button>
+        <button class="icon-btn" type="button" aria-label="Наступний проєкт" data-modal-next><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-right"></use></svg></button>
+      </div>
+    </div>
+  </template>
+
+  <script type="application/json" id="projects-data">
+  {
+    "weatherly": {
+      "title": "Weatherly",
+      "year": 2026,
+      "featured": true,
+      "tags": [
+        "JavaScript",
+        "Fetch API"
+      ],
+      "description": "Погодний віджет на відкритому API. Прогноз на 5 днів, пошук міста з підказками, улюблені міста зберігаються між сесіями. Без інтернету показує останні збережені дані.",
+      "done": [
+        "Верстку за власним макетом у Figma",
+        "Пошук із затримкою запитів під час введення",
+        "Кешування відповідей і офлайн-режим",
+        "Lighthouse 98 за доступністю"
+      ],
+      "role": "Соло-розробник",
+      "duration": "3 тижні",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Fetch API"
+      ],
+      "demo": "https://github.com/BoichakOleksandr",
+      "demoLabel": "Відкрити демо",
+      "code": "https://github.com/BoichakOleksandr"
+    },
+    "zerno": {
+      "title": "Кав'ярня «Зерно»",
+      "year": 2025,
+      "featured": false,
+      "tags": [
+        "Верстка",
+        "Фриланс"
+      ],
+      "description": "Лендинг для локальної кав'ярні в Луцьку. Меню з фільтром за категоріями, мапа з адресою, форма бронювання столика. Перший проєкт для реального замовника — від макета до публікації і правок після запуску.",
+      "done": [
+        "Адаптивну верстку за макетом замовника",
+        "Меню з фільтром за категоріями",
+        "Форму бронювання з перевіркою полів",
+        "Публікацію і правки після запуску"
+      ],
+      "role": "Фриланс, верстальник",
+      "duration": "1 місяць",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "demo": "https://github.com/BoichakOleksandr",
+      "demoLabel": "Відкрити сайт",
+      "code": "https://github.com/BoichakOleksandr"
+    },
+    "pomodoro": {
+      "title": "Pomodoro Flow",
+      "year": 2025,
+      "featured": false,
+      "tags": [
+        "JavaScript",
+        "LocalStorage"
+      ],
+      "description": "Таймер концентрації за технікою Pomodoro. Налаштування тривалості циклів, звукові сигнали й сповіщення, статистика за тиждень у вигляді графіка.",
+      "done": [
+        "Налаштування тривалості роботи і перерв",
+        "Звукові сигнали і системні сповіщення",
+        "Графік статистики за тиждень на SVG",
+        "Збереження налаштувань у LocalStorage"
+      ],
+      "role": "Соло-розробник",
+      "duration": "2 тижні",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "LocalStorage"
+      ],
+      "demo": "https://github.com/BoichakOleksandr",
+      "demoLabel": "Відкрити демо",
+      "code": "https://github.com/BoichakOleksandr"
+    },
+    "routes": {
+      "title": "Міські маршрути",
+      "year": 2025,
+      "featured": false,
+      "tags": [
+        "JavaScript",
+        "Навчальний"
+      ],
+      "description": "Інтерактивна мапа пішохідних маршрутів містом: точки інтересу, фото і орієнтовний час на кожен маршрут. Курсова робота з веб-програмування.",
+      "done": [
+        "Мапу маршрутів на SVG з точками інтересу",
+        "Фільтр маршрутів за тривалістю",
+        "Картки місць із фото й описом",
+        "Дані маршрутів в окремому JSON"
+      ],
+      "role": "Курсова робота",
+      "duration": "6 тижнів",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON"
+      ],
+      "demo": "https://github.com/BoichakOleksandr",
+      "demoLabel": "Відкрити демо",
+      "code": "https://github.com/BoichakOleksandr"
+    },
+    "kulbaba": {
+      "title": "UI Kit «Кульбаба»",
+      "year": 2025,
+      "featured": false,
+      "tags": [
+        "Дизайн",
+        "Figma"
+      ],
+      "description": "Набір компонентів у Figma: кнопки, поля, картки, навігація — понад 40 елементів у світлій і темній темах, з токенами кольорів і типографіки.",
+      "done": [
+        "Понад 40 компонентів з варіантами станів",
+        "Світлу і темну теми на змінних",
+        "Токени кольорів, відступів і типографіки",
+        "Короткий посібник для розробників"
+      ],
+      "role": "Дизайнер",
+      "duration": "1 місяць",
+      "stack": [
+        "Figma",
+        "Auto Layout",
+        "Variables"
+      ],
+      "demo": "https://www.figma.com/",
+      "demoLabel": "Відкрити у Figma",
+      "code": null
+    },
+    "quiz": {
+      "title": "Квіз «Хто ти в IT?»",
+      "year": 2024,
+      "featured": false,
+      "tags": [
+        "Верстка",
+        "Навчальний"
+      ],
+      "description": "Тест з 10 питань про те, яка роль в IT тобі ближча. Прогрес-бар, підсумкова картка результату і кнопка «поділитися». Мій перший проєкт з JavaScript.",
+      "done": [
+        "10 питань з прогрес-баром",
+        "Підрахунок результату й підсумкову картку",
+        "Кнопку «поділитися» через Web Share API",
+        "Адаптивну верстку від 360 px"
+      ],
+      "role": "Соло-розробник",
+      "duration": "1 тиждень",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "demo": "https://github.com/BoichakOleksandr",
+      "demoLabel": "Відкрити демо",
+      "code": "https://github.com/BoichakOleksandr"
+    }
+  }
+  </script>
+</body>
+</html>

@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Навички — Олександр Бойчак</title>
+  <meta name="description" content="Основний стек, навички по категоріях, сертифікати і що я вивчаю зараз.">
+  <meta name="theme-color" content="#F4F1EA">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Навички — Олександр Бойчак">
+  <meta property="og:description" content="Основний стек, навички по категоріях, сертифікати і що я вивчаю зараз.">
+  <meta property="og:locale" content="uk_UA">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <script>
+    /* Runs before the first paint, so a dark theme never flashes light. */
+    (function () {
+      var root = document.documentElement;
+      var theme = null;
+      root.classList.add('js');
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      root.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Unbounded:wght@500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="page page--skills" id="top">
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <div class="scroll-sentinel" data-scroll-sentinel aria-hidden="true"></div>
+  <header class="header" data-header>
+    <div class="header__bar">
+      <div class="container header__inner">
+        <a class="logo" href="index.html" aria-label="Олександр Бойчак — на головну">
+          <span class="logo__mark" aria-hidden="true">ОБ</span>
+          <span class="logo__text" aria-hidden="true">
+            <span class="logo__name">Олександр Бойчак</span>
+            <span class="logo__role">front-end · junior</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Головна навігація">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="index.html">Головна</a></li>
+            <li><a class="nav__link" href="about.html">Про мене</a></li>
+            <li><a class="nav__link" href="skills.html" aria-current="page">Навички</a></li>
+            <li><a class="nav__link" href="projects.html">Проєкти</a></li>
+            <li><a class="nav__link" href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Увімкнути темну тему"><svg class="icon theme-toggle__moon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#moon"></use></svg><svg class="icon theme-toggle__sun" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#sun"></use></svg></button>
+          <a class="btn btn--secondary btn--sm header__cv" href="assets/docs/oleksandr-boichak-cv.pdf" download>
+            <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#download"></use></svg>
+            Резюме<span class="sr-only"> (PDF)</span>
+          </a>
+          <button class="icon-btn icon-btn--ink header__burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="menu" data-menu-open>
+            <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#menu"></use></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="menu dotgrid" id="menu" aria-label="Меню сайту" data-menu>
+    <div class="menu__inner">
+      <div class="menu__top">
+        <a class="logo" href="index.html" aria-label="Олександр Бойчак — на головну"><span class="logo__mark" aria-hidden="true">ОБ</span></a>
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Увімкнути темну тему"><svg class="icon theme-toggle__moon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#moon"></use></svg><svg class="icon theme-toggle__sun" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#sun"></use></svg></button>
+        <button class="icon-btn icon-btn--sun" type="button" aria-label="Закрити меню" data-menu-close>
+          <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#close"></use></svg>
+        </button>
+      </div>
+      <nav class="menu__nav" aria-label="Мобільна навігація">
+        <ul class="menu__list">
+          <li><a class="menu__link" href="index.html"><span class="menu__num" aria-hidden="true">01</span><span class="menu__text">Головна</span></a></li>
+          <li><a class="menu__link" href="about.html"><span class="menu__num" aria-hidden="true">02</span><span class="menu__text">Про мене</span></a></li>
+          <li><a class="menu__link" href="skills.html" aria-current="page"><span class="menu__num" aria-hidden="true">03</span><span class="menu__text">Навички</span></a></li>
+          <li><a class="menu__link" href="projects.html"><span class="menu__num" aria-hidden="true">04</span><span class="menu__text">Проєкти</span></a></li>
+          <li><a class="menu__link" href="contact.html"><span class="menu__num" aria-hidden="true">05</span><span class="menu__text">Контакти</span></a></li>
+        </ul>
+      </nav>
+      <div class="menu__bottom">
+        <a class="btn btn--primary btn--block" href="assets/docs/oleksandr-boichak-cv.pdf" download>
+          <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#download"></use></svg>
+          Резюме PDF
+        </a>
+        <div class="menu__row">
+          <p class="menu__status"><span class="status-dot" aria-hidden="true"></span>Відкритий до стажування</p>
+          <ul class="social menu__social" aria-label="Я в мережі">
+            <li><a class="icon-btn" href="https://github.com/BoichakOleksandr" aria-label="GitHub"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#code"></use></svg></a></li>
+            <li><a class="icon-btn" href="https://t.me/username" aria-label="Telegram"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#send"></use></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <main id="main">
+    <section class="page-head dotgrid" aria-labelledby="page-title">
+      <div class="container page-head__inner">
+        <nav class="breadcrumbs" aria-label="Хлібні крихти">
+          <ol class="breadcrumbs__list">
+            <li><a href="index.html">Головна</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page">Навички</li>
+          </ol>
+        </nav>
+        <p class="eyebrow">03 — Навички</p>
+        <h1 class="h1 page-head__title" id="page-title">Що я вмію</h1>
+        <p class="lead page-head__lead">Чесна самооцінка — від «впевнено» до «тільки починаю». Оновлюю щосеместру.</p>
+      </div>
+    </section>
+
+    <div class="container page-body">
+      <section class="skills-section" aria-labelledby="core-title">
+        <h2 class="label skills-section__label" id="core-title">Основний стек</h2>
+        <ul class="rings">
+          <li class="card rings__item">
+            <div class="ring" style="--value: 90" role="img" aria-label="HTML — 90 відсотків" data-reveal><span class="ring__label" data-count="90" data-suffix="%">90%</span></div>
+            <div class="rings__meta">
+              <span class="rings__name">HTML</span>
+              <span class="lvl-tag lvl-tag--hi">Впевнено</span>
+            </div>
+          </li>
+          <li class="card rings__item">
+            <div class="ring" style="--value: 85" role="img" aria-label="CSS — 85 відсотків" data-reveal><span class="ring__label" data-count="85" data-suffix="%">85%</span></div>
+            <div class="rings__meta">
+              <span class="rings__name">CSS</span>
+              <span class="lvl-tag lvl-tag--hi">Впевнено</span>
+            </div>
+          </li>
+          <li class="card rings__item">
+            <div class="ring" style="--value: 65" role="img" aria-label="JavaScript — 65 відсотків" data-reveal><span class="ring__label" data-count="65" data-suffix="%">65%</span></div>
+            <div class="rings__meta">
+              <span class="rings__name">JavaScript</span>
+              <span class="lvl-tag lvl-tag--mid">Добре</span>
+            </div>
+          </li>
+          <li class="card rings__item">
+            <div class="ring" style="--value: 70" role="img" aria-label="Git — 70 відсотків" data-reveal><span class="ring__label" data-count="70" data-suffix="%">70%</span></div>
+            <div class="rings__meta">
+              <span class="rings__name">Git</span>
+              <span class="lvl-tag lvl-tag--mid">Добре</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="skills-section tabs" aria-labelledby="detail-title" data-tabs>
+        <div class="tabs__head">
+          <div class="section-head">
+            <p class="eyebrow">Детально</p>
+            <h2 class="h2" id="detail-title">Навички по категоріях</h2>
+          </div>
+          <div class="tabs__list" role="tablist" aria-label="Категорії навичок">
+            <button class="tabs__tab" id="tab-hard" type="button" role="tab" aria-selected="true" aria-controls="panel-hard">Технічні</button>
+            <button class="tabs__tab" id="tab-soft" type="button" role="tab" aria-selected="false" aria-controls="panel-soft" tabindex="-1">Soft skills</button>
+            <button class="tabs__tab" id="tab-tools" type="button" role="tab" aria-selected="false" aria-controls="panel-tools" tabindex="-1">Інструменти</button>
+          </div>
+        </div>
+        <div class="card tabs__panel" id="panel-hard" role="tabpanel" aria-labelledby="tab-hard" tabindex="0">
+          <ul class="skill-list">
+            <li class="skill">
+              <div class="skill__top">
+                <span class="skill__name">Семантичний HTML</span>
+                <span class="lvl-tag lvl-tag--hi">Впевнено</span>
+                <span class="skill__value" aria-hidden="true" data-count="90" data-suffix="%">90%</span>
+              </div>
+              <div class="bar" role="img" aria-label="Семантичний HTML: 90 відсотків" data-reveal><span class="bar__fill" style="--value: 90; --delay: 0ms"></span></div>
+            </li>
+            <li class="skill">
+              <div class="skill__top">
+                <span class="skill__name">CSS: Flexbox і Grid</span>
+                <span class="lvl-tag lvl-tag--hi">Впевнено</span>
+                <span class="skill__value" aria-hidden="true" data-count="85" data-suffix="%">85%</span>
+              </div>
+              <div class="bar" role="img" aria-label="CSS: Flexbox і Grid: 85 відсотків" data-reveal><span class="bar__fill" style="--value: 85; --delay: 80ms"></span></div>
+            </li>
+            <li class="skill">
+              <div class="skill__top">
+                <span class="skill__name">Адаптивна верстка</span>
+                <span class="lvl-tag lvl-tag--hi">Впевнено</span>
+                <span class="skill__value" aria-hidden="true" data-count="80" data-suffix="%">80%</span>
+              </div>
+              <div class="bar" role="img" aria-label="Адаптивна верстка: 80 відсотків" data-reveal><span class="bar__fill" style="--value: 80; --delay: 160ms"></span></div>
+            </li>
+            <li class="skill">
+              <div class="skill__top">
+                <span class="skill__name">Git і GitHub</span>
+                <span class="lvl-tag lvl-tag--mid">Добре</span>
+                <span class="skill__value" aria-hidden="true" data-count="70" data-suffix="%">70%</span>
+              </div>
+              <div class="bar" role="img" aria-label="Git і GitHub: 70 відсотків" data-reveal><span class="bar__fill" style="--value: 70; --delay: 240ms"></span></div>
+            </li>
+            <li class="skill">
+              <div class="skill__top">
+                <span class="skill__name">JavaScript і DOM</span>
+                <span class="lvl-tag lvl-tag--mid">Добре</span>
+                <span class="skill__value" aria-hidden="true" data-count="65" data-suffix="%">65%</span>
+              </div>
+              <div class="bar" role="img" aria-label="JavaScript і DOM: 65 відсотків" data-reveal><span class="bar__fill" style="--value: 65; --delay: 320ms"></span></div>
+            </li>
+            <li class="skill">
+              <div class="skill__top">
+                <span class="skill__name">Figma для розробника</span>
+                <span class="lvl-tag lvl-tag--mid">Добре</span>
+                <span class="skill__value" aria-hidden="true" data-count="60" data-suffix="%">60%</span>
+              </div>
+              <div class="bar" role="img" aria-label="Figma для розробника: 60 відсотків" data-reveal><span class="bar__fill" style="--value: 60; --delay: 400ms"></span></div>
+            </li>
+            <li class="skill">
+              <div class="skill__top">
+                <span class="skill__name">Доступність (a11y)</span>
+                <span class="lvl-tag lvl-tag--lo">Базово</span>
+                <span class="skill__value" aria-hidden="true" data-count="55" data-suffix="%">55%</span>
+              </div>
+              <div class="bar" role="img" aria-label="Доступність (a11y): 55 відсотків" data-reveal><span class="bar__fill" style="--value: 55; --delay: 480ms"></span></div>
+            </li>
+            <li class="skill">
+              <div class="skill__top">
+                <span class="skill__name">Fetch API і JSON</span>
+                <span class="lvl-tag lvl-tag--lo">Базово</span>
+                <span class="skill__value" aria-hidden="true" data-count="50" data-suffix="%">50%</span>
+              </div>
+              <div class="bar" role="img" aria-label="Fetch API і JSON: 50 відсотків" data-reveal><span class="bar__fill" style="--value: 50; --delay: 560ms"></span></div>
+            </li>
+          </ul>
+        </div>
+        <div class="card tabs__panel" id="panel-soft" role="tabpanel" aria-labelledby="tab-soft" tabindex="0" hidden>
+          <ul class="soft-list">
+            <li class="soft-list__item"><span class="h3">Доводжу до кінця</span><span class="muted">12 проєктів у портфоліо — жоден не покинутий «на 90%».</span></li>
+            <li class="soft-list__item"><span class="h3">Командна робота</span><span class="muted">Хакатон у команді з чотирьох: гілки, pull request-и, код-рев'ю.</span></li>
+            <li class="soft-list__item"><span class="h3">Пояснюю просто</span><span class="muted">Допомагаю одногрупникам розібратися з версткою і Git.</span></li>
+            <li class="soft-list__item"><span class="h3">Англійська B2</span><span class="muted">Читаю документацію MDN і специфікації в оригіналі.</span></li>
+          </ul>
+        </div>
+        <div class="card tabs__panel" id="panel-tools" role="tabpanel" aria-labelledby="tab-tools" tabindex="0" hidden>
+          <ul class="tool-list">
+            <li class="tool-list__item">VS Code<span class="tool-list__freq">щодня</span></li>
+            <li class="tool-list__item">Chrome DevTools<span class="tool-list__freq">щодня</span></li>
+            <li class="tool-list__item">Git і GitHub<span class="tool-list__freq">щодня</span></li>
+            <li class="tool-list__item">Figma<span class="tool-list__freq">часто</span></li>
+            <li class="tool-list__item">Lighthouse<span class="tool-list__freq">часто</span></li>
+            <li class="tool-list__item">W3C Validator<span class="tool-list__freq">іноді</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="skills-section" aria-labelledby="cert-title">
+        <div class="section-head section-head--row">
+          <h2 class="h2" id="cert-title">Сертифікати</h2>
+          <p class="ff-mono small faint">4 документи</p>
+        </div>
+        <!-- Two markups on purpose: a real table on wide screens, a list of cards on
+             phones. Changing a table's display would break its semantics. -->
+        <div class="card table-card">
+          <table class="tbl">
+            <thead>
+              <tr>
+                <th scope="col">Курс</th>
+                <th scope="col">Платформа</th>
+                <th scope="col">Рік</th>
+                <th scope="col" class="tbl__doc">Документ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="tbl__name">Responsive Web Design</td>
+                <td class="tbl__platform">freeCodeCamp</td>
+                <td class="tbl__year">2025</td>
+                <td class="tbl__doc"><a class="tbl__link" href="#cert-title">Переглянути<span class="sr-only"> сертифікат «Responsive Web Design»</span> <span class="tbl__link-arrow" aria-hidden="true">↗</span></a></td>
+              </tr>
+              <tr>
+                <td class="tbl__name">JavaScript Algorithms and Data Structures</td>
+                <td class="tbl__platform">freeCodeCamp</td>
+                <td class="tbl__year">2025</td>
+                <td class="tbl__doc"><a class="tbl__link" href="#cert-title">Переглянути<span class="sr-only"> сертифікат «JavaScript Algorithms and Data Structures»</span> <span class="tbl__link-arrow" aria-hidden="true">↗</span></a></td>
+              </tr>
+              <tr>
+                <td class="tbl__name">Основи Git і GitHub</td>
+                <td class="tbl__platform">Онлайн-курс</td>
+                <td class="tbl__year">2024</td>
+                <td class="tbl__doc"><a class="tbl__link" href="#cert-title">Переглянути<span class="sr-only"> сертифікат «Основи Git і GitHub»</span> <span class="tbl__link-arrow" aria-hidden="true">↗</span></a></td>
+              </tr>
+              <tr>
+                <td class="tbl__name">Англійська для IT, рівень B2</td>
+                <td class="tbl__platform">Мовна школа</td>
+                <td class="tbl__year">2025</td>
+                <td class="tbl__doc"><a class="tbl__link" href="#cert-title">Переглянути<span class="sr-only"> сертифікат «Англійська для IT, рівень B2»</span> <span class="tbl__link-arrow" aria-hidden="true">↗</span></a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="cert-list">
+          <li class="card cert">
+            <span class="cert__name">Responsive Web Design</span>
+            <span class="cert__meta">freeCodeCamp · 2025</span>
+            <a class="tbl__link" href="#cert-title">Переглянути<span class="sr-only"> сертифікат «Responsive Web Design»</span> <span class="tbl__link-arrow" aria-hidden="true">↗</span></a>
+          </li>
+          <li class="card cert">
+            <span class="cert__name">JavaScript Algorithms and Data Structures</span>
+            <span class="cert__meta">freeCodeCamp · 2025</span>
+            <a class="tbl__link" href="#cert-title">Переглянути<span class="sr-only"> сертифікат «JavaScript Algorithms and Data Structures»</span> <span class="tbl__link-arrow" aria-hidden="true">↗</span></a>
+          </li>
+          <li class="card cert">
+            <span class="cert__name">Основи Git і GitHub</span>
+            <span class="cert__meta">Онлайн-курс · 2024</span>
+            <a class="tbl__link" href="#cert-title">Переглянути<span class="sr-only"> сертифікат «Основи Git і GitHub»</span> <span class="tbl__link-arrow" aria-hidden="true">↗</span></a>
+          </li>
+          <li class="card cert">
+            <span class="cert__name">Англійська для IT, рівень B2</span>
+            <span class="cert__meta">Мовна школа · 2025</span>
+            <a class="tbl__link" href="#cert-title">Переглянути<span class="sr-only"> сертифікат «Англійська для IT, рівень B2»</span> <span class="tbl__link-arrow" aria-hidden="true">↗</span></a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="skills-section" aria-labelledby="learn-title">
+        <div class="section-head section-head--row">
+          <h2 class="h2" id="learn-title">Зараз вивчаю</h2>
+          <p class="ff-mono small faint">Оновлено: жовтень 2026</p>
+        </div>
+        <ul class="learning">
+          <li class="learning__item"><span class="learning__name">TypeScript</span><span class="learning__since">з вересня 2026</span></li>
+          <li class="learning__item"><span class="learning__name">CSS-анімації і View Transitions</span><span class="learning__since">з серпня 2026</span></li>
+          <li class="learning__item"><span class="learning__name">Web Components</span><span class="learning__since">з жовтня 2026</span></li>
+          <li class="learning__item learning__item--next"><span class="learning__name">React</span><span class="learning__since">наступний у плані</span></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__cta">
+        <p class="label footer__kicker">Є ідея чи вакансія?</p>
+        <a class="footer__big" href="contact.html">
+          Давайте поговоримо
+          <svg class="icon" width="44" height="44" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#external"></use></svg>
+        </a>
+      </div>
+      <div class="footer__cols">
+        <nav class="footer__col" aria-label="Навігація у футері">
+          <p class="label footer__title">Сторінки</p>
+          <ul class="footer__list">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про мене</a></li>
+            <li><a href="skills.html">Навички</a></li>
+            <li><a href="projects.html">Проєкти</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <p class="label footer__title">Я в мережі</p>
+          <ul class="footer__list">
+            <li><a href="https://github.com/BoichakOleksandr">GitHub <span class="footer__ext" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://t.me/username">Telegram <span class="footer__ext" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/username">LinkedIn <span class="footer__ext" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-current-year>2026</span> Олександр Бойчак<span class="footer__made"> · Зроблено вручну: HTML, CSS, JS</span></p>
+        <a class="footer__top" href="#top">
+          <span class="footer__top-text">Вгору</span>
+          <span class="footer__top-circle"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-up"></use></svg></span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Вгору" data-to-top>
+    <svg class="icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#arrow-up"></use></svg>
+  </button>
+
+</body>
+</html>
